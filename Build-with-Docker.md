@@ -4,7 +4,7 @@
 `cd wownero`
 
 ## Build Docker Image
-`docker build --no-cache --network=host --build-arg NPROC=2 -t wownero .`
+`docker build --no-cache --network=host --build-arg NPROC=2 -t wownero:master .`
 
 `docker images`
 
