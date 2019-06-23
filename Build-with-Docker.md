@@ -8,8 +8,14 @@
 
 `docker images`
 
-## Copy Files From Image to Host
-`docker cp <containerId>:/data/ ~/wownero_docker`
-
 ## Run Container
-`docker run -it --entrypoint /bin/bash <containerId>`
+`docker run -it --entrypoint /bin/bash <IMAGE ID>`
+
+`docker ps`
+
+## Copy Files From Container to Host
+`docker cp <Container Id>:/data/ ~/wownero_docker`
+
+## Deleted Image
+
+`docker rmi <IMAGE ID> -f`
