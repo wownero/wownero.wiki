@@ -23,6 +23,8 @@
 
 `docker ps`
 
+`docker commit <CONTAINER ID> <REPOSITORY>`
+
 ## Copy Files From Container to Host
 `docker cp <Container Id>:/data/ ~/wownero_docker`
 
