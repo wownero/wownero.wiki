@@ -1,5 +1,3 @@
-##Specifications
-
 - **Launched**: April 1st, 2018
 
 - **Proof of Work**: RandomWOW ('Lite' RandomX variant with 1MB scratchpad)
