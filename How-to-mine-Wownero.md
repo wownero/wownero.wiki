@@ -1,6 +1,3 @@
-
-There will be no support for pools or mining software in the upcoming fork. 
-
 To solo mine, follow these directions:
 
 # Windows 10
